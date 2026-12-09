@@ -1,3 +1,3 @@
-# Tank Rumble
+# Tank Barrage
 
-Support and privacy policy pages for the Tank Rumble iOS game.
+Support and privacy policy pages for the Tank Barrage iOS game.
